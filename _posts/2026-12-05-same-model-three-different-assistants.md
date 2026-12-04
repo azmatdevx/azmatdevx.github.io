@@ -5,6 +5,7 @@ description: "GPT 6.1 in ChatGPT, GitHub Copilot and an internal RAG system can 
 date: 2026-12-05 02:58:46 +0400
 author: azmat
 tags: [AI, Engineering]
+image: '/images/model-assistant.webp'
 featured: false
 toc: false
 ---
